@@ -4,5 +4,7 @@ python-multipart==0.0.20
 requests==2.32.3
 deepface==0.0.93
 tensorflow==2.15.1
+keras==2.15.0
+mtcnn==0.1.1
 numpy==1.26.4
 opencv-python-headless==4.10.0.84
